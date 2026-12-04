@@ -2,10 +2,10 @@
   "day": 4,
   "time": "15:00",
   "footer": "KAYNAK: OSE",
-  "last_run": "2026-11-27",
+  "last_run": "2026-12-04",
   "update_offset": 167860032,
   "channels": {
-    "oyunsektoruetkinlikleri": 4092
+    "oyunsektoruetkinlikleri": 4122
   },
   "sent_ids": {
     "oyunsektoruetkinlikleri": [
@@ -66,7 +66,27 @@
       4089,
       4090,
       4091,
-      4092
+      4092,
+      4102,
+      4103,
+      4104,
+      4105,
+      4106,
+      4107,
+      4108,
+      4110,
+      4111,
+      4112,
+      4113,
+      4114,
+      4115,
+      4116,
+      4117,
+      4118,
+      4119,
+      4120,
+      4121,
+      4122
     ]
   }
 }
